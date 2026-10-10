@@ -141,7 +141,7 @@ export const ASSETS: Asset[] = [
     owner: "Company",
     truthStatus: "decorative",
     publicOk: true,
-    attribution: "Pedologicus mark © Company",
+    attribution: "Terrikus mark © Company",
     provenance: "Copied unchanged from icons/icon.svg (the README icon) on 2026-10-09.",
   },
   {
