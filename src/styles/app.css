@@ -592,10 +592,6 @@ button {
   --hud-glass: rgb(22 28 25 / 0.35);
   --hud-glass-hover: rgb(22 28 25 / 0.55);
 }
-.app[data-tone="dark"] .brand-wordmark,
-.app[data-tone="dark"] .title-wordmark {
-  filter: brightness(0) invert(1);
-}
 .brand {
   display: flex;
   align-items: center;
@@ -611,11 +607,6 @@ button {
   padding-right: 14px;
   border-right: 1px solid currentColor;
   border-right-color: color-mix(in srgb, currentColor 25%, transparent);
-}
-.brand-wordmark {
-  display: block;
-  height: 18px;
-  width: auto;
 }
 .brand-name {
   font-family: var(--font-display);
@@ -1986,27 +1977,29 @@ input[type="range"] {
   border-radius: 12px;
   animation: rise 0.9s var(--ease-chart);
 }
-/* The company mark sits on the picture's corner, not in the card. On first paint it stands
-   large over the valley's fields, then settles into the corner once the music starts. */
-.title-wordmark {
+/* Maker's mark, shared across Maurice's apps: "by" + signature in Rock Salt, linked home. */
+.mf-badge {
   position: absolute;
   right: clamp(16px, 5vw, 72px);
-  top: clamp(16px, 4vh, 40px);
-  height: clamp(24px, 3.4vw, 60px);
-  width: auto;
-  transition:
-    right 1.2s var(--ease-chart),
-    top 1.2s var(--ease-chart),
-    height 1.2s var(--ease-chart),
-    transform 1.2s var(--ease-chart),
-    filter 1.2s var(--ease-chart);
+  bottom: 20px;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--glass);
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  color: var(--color-ink);
+  text-decoration: none;
+  opacity: 0.75;
+  transition: opacity 0.2s ease;
 }
-.title-wordmark[data-splash="true"] {
-  right: 50%;
-  top: 60%;
-  height: clamp(48px, 10vw, 150px);
-  transform: translate(50%, -50%);
-  filter: brightness(0) invert(1);
+.mf-badge:hover {
+  opacity: 1;
+  text-decoration: underline;
+  text-decoration-thickness: 0.5px;
+}
+.mf-badge span {
+  font-family: "Rock Salt", cursive;
+  font-size: 11px;
 }
 /* While the music loads: a quiet status under the logo. */
 .title-splash {
