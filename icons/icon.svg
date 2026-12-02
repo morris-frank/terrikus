@@ -1,25 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
-  <!-- Terrikus mark: a world in cross-section. Sky above, horizons below,
-       and three nested rings for the scale ladder; Lime marks the one subject
-       the player follows. Colours: Obsidian #29332E ground, Lime #8EDE3D,
-       scale-gold 1-4 for the horizons, light gold #F4ECE2 for sky. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <defs>
-    <clipPath id="disc"><circle cx="512" cy="512" r="330"/></clipPath>
-  </defs>
-  <rect width="1024" height="1024" rx="224" fill="#29332E"/>
-  <g clip-path="url(#disc)">
-    <rect x="160" y="160" width="704" height="704" fill="#F4ECE2"/>
-    <path d="M160 470 C 300 430 420 455 512 440 C 610 425 720 450 864 420 L 864 864 L 160 864 Z" fill="#64461E"/>
-    <path d="M160 470 C 300 430 420 455 512 440 C 610 425 720 450 864 420 L 864 500 C 720 520 610 505 512 515 C 410 525 300 510 160 535 Z" fill="#36250F"/>
-    <path d="M160 640 C 300 620 420 650 512 635 C 620 618 720 640 864 615 L 864 864 L 160 864 Z" fill="#95692D"/>
-    <path d="M160 770 C 300 755 420 780 512 768 C 620 752 720 772 864 750 L 864 864 L 160 864 Z" fill="#CB8F3D"/>
-    <g fill="#F4ECE2" opacity="0.55">
-      <circle cx="300" cy="580" r="9"/><circle cx="660" cy="600" r="7"/><circle cx="420" cy="700" r="11"/>
-      <circle cx="720" cy="705" r="8"/><circle cx="560" cy="560" r="6"/><circle cx="350" cy="810" r="10"/>
-    </g>
+  <filter id="paint" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="7" result="warp"/>
+    <feDisplacementMap in="SourceGraphic" in2="warp" scale="7" xChannelSelector="R" yChannelSelector="G" result="wob"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="3" result="grain"/>
+    <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 0.62" result="grainA"/>
+    <feComposite in="grainA" in2="wob" operator="in" result="grainIn"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="11" result="blot"/>
+    <feColorMatrix in="blot" type="matrix" values="0 0 0 0 0.25  0 0 0 0 0.18  0 0 0 0 0.12  0 0 0 1.1 -0.45" result="blotA"/>
+    <feComposite in="blotA" in2="wob" operator="in" result="blotIn"/>
+    <feMerge result="painted"><feMergeNode in="wob"/><feMergeNode in="blotIn"/><feMergeNode in="grainIn"/></feMerge>
+    <feGaussianBlur in="SourceAlpha" stdDeviation="7"/>
+    <feOffset dx="3" dy="8" result="sh"/>
+    <feFlood flood-color="#000" flood-opacity="0.45"/><feComposite in2="sh" operator="in" result="shadow"/>
+    <feMerge><feMergeNode in="shadow"/><feMergeNode in="painted"/></feMerge>
+  </filter></defs>
+  <rect width="512" height="512" rx="112" fill="#181818"/>
+  <g filter="url(#paint)">
+  <clipPath id="soil"><path d="M114,210 H398 Q424,210 424,236 V406 Q424,432 398,432 H114 Q88,432 88,406 V236 Q88,210 114,210 Z"/></clipPath><g clip-path="url(#soil)"><path d="M0,0 H512 V512 H0 Z" fill="#9cadb5"/><path d="M0,0 H512 V372 C400,392 300,352 200,380 C140,396 80,370 0,380 Z" fill="#e9ddc0"/><path d="M0,0 H512 V300 C420,318 340,284 250,308 C170,328 100,294 0,306 Z" fill="#d99a80"/><path d="M0,0 H512 V246 C400,256 300,238 200,252 C140,260 80,244 0,250 Z" fill="#a5ae86"/><path d="M0,380 C80,370 140,396 200,380 C300,352 400,392 512,372" fill="none" stroke="#3a2f28" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M0,306 C100,294 170,328 250,308 C340,284 420,318 512,300" fill="none" stroke="#3a2f28" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M0,250 C80,244 140,260 200,252 C300,238 400,256 512,246" fill="none" stroke="#3a2f28" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M142,340 a18,12 0 1,0 36,0 a18,12 0 1,0 -36,0 Z" fill="#e9ddc0" stroke="#3a2f28" stroke-width="5" stroke-linejoin="round" /><path d="M308,336 a22,14 0 1,0 44,0 a22,14 0 1,0 -44,0 Z" fill="#e9ddc0" stroke="#3a2f28" stroke-width="5" stroke-linejoin="round" /><path d="M234,410 a16,10 0 1,0 32,0 a16,10 0 1,0 -32,0 Z" fill="#e9ddc0" stroke="#3a2f28" stroke-width="5" stroke-linejoin="round" /></g>
+  <path d="M114,210 H398 Q424,210 424,236 V406 Q424,432 398,432 H114 Q88,432 88,406 V236 Q88,210 114,210 Z" fill="none" stroke="#3a2f28" stroke-width="5" stroke-linejoin="round" />
+  <path d="M256,214 V118" fill="none" stroke="#3a2f28" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><path d="M256,214 V118" fill="none" stroke="#a5ae86" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M256,150 C224,150 190,134 176,96 C214,90 250,110 256,150 Z" fill="#a5ae86" stroke="#3a2f28" stroke-width="5" stroke-linejoin="round" />
+  <path d="M256,128 C282,124 318,104 330,72 C294,68 262,90 256,128 Z" fill="#a5ae86" stroke="#3a2f28" stroke-width="5" stroke-linejoin="round" />
   </g>
-  <circle cx="512" cy="512" r="330" fill="none" stroke="#29332E" stroke-width="18"/>
-  <circle cx="586" cy="600" r="96" fill="none" stroke="#8EDE3D" stroke-width="22"/>
-  <circle cx="586" cy="600" r="36" fill="#8EDE3D"/>
-  <circle cx="512" cy="512" r="384" fill="none" stroke="#8EDE3D" stroke-width="10" stroke-dasharray="4 30" stroke-linecap="round" opacity="0.6"/>
 </svg>
