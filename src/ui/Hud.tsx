@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { chapter, sceneChapter } from "../content";
 import type { Scale, Scene } from "../content/schema";
+import { assetUrl } from "../assets/urls";
 import { t, tl } from "../i18n";
 
 /** `bar`: a typical scale-bar length (m) at that rung; a much shorter bar marks a close-up. */
@@ -73,6 +74,7 @@ export function Hud({ scene, stamps, onUp, onNotebook, onTruth, onSettings, onHe
       <header className="hud-top">
         <a className="brand" href="#/">
           <span className="brand-names">
+            <img className="brand-wordmark" src={assetUrl("brand-wordmark")} alt="Soilytix" />
             <span className="brand-name">Terrikus</span>
           </span>
           <span className="sr-only">{t(", back to the title screen")}</span>
