@@ -2,6 +2,7 @@
 import { CHAPTERS } from "../content";
 import { targetHref } from "../app/router";
 import type { Save } from "../save/schema";
+import { assetUrl } from "../assets/urls";
 import { LangToggle, tr } from "./common";
 import { t } from "../i18n";
 import { mixer, type BedScene } from "../audio/mixer";
@@ -92,6 +93,7 @@ export function Title({
   return (
     <>
       {birds && <Birds />}
+      <img className="title-wordmark" data-splash={splash} src={assetUrl("brand-wordmark")} alt="Soilytix" />
       {splash && sound && (
         <p className="title-splash" role="status">
           <span className="title-splash-hint">
