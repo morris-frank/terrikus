@@ -94,11 +94,12 @@
   width: 1.2em;
   margin-right: 0.4em;
   vertical-align: middle;
-  border-top: 2px solid var(--color-functional-dark-yellow);
+  height: 0;
+  border: 1px solid var(--color-functional-dark-yellow); /* a 2px legend line on a zero-height box */
 }
 .c13-legend li[data-k="2"]::before,
 .c13-legend li[data-k="3"]::before {
-  border-top-style: dashed;
+  border-style: dashed;
 }
 .c13-pair {
   display: grid;
