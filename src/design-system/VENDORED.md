@@ -1,12 +1,12 @@
 # The vendored design system tokens
 
-`tokens.css` and `fonts.css` are byte-for-byte copies of the token sheet in the
-platform monorepo. Only the tokens are vendored: Soil Worlds builds its own
+`tokens.css` and `fonts.css` are copies of the token sheet in the platform
+monorepo; `tokens.css` differs only in its header comment. Only the tokens are vendored: Soil Worlds builds its own
 components (bench, notebook, chains) because the system has none of them.
 
 |               |                                                                                    |
 | ------------- | ---------------------------------------------------------------------------------- |
-| Source repo   | `Company/platform`                                                                |
+| Source repo   | a private design-system repo                                                       |
 | Source commit | `7441225df5006c9d85e00906741d26801720ba22` (2026-10-05, last change to the tokens) |
 | Source path   | `packages/design-system/src/tokens/{tokens,fonts}.css` (package v0.2.0)            |
 | Vendored on   | 2026-10-06                                                                         |
@@ -23,7 +23,7 @@ file's SHA-256 differs from this table, so an edit in place fails
 Colours the illustration needs that the system does not carry live in
 `src/styles/scene.css` (the world register, art-direction §2), never here.
 
-| File         | SHA-256 at the source commit                                       |
+| File         | SHA-256                                                            |
 | ------------ | ------------------------------------------------------------------ |
-| `tokens.css` | `c92d060200310e449f774eb27ecf58219f016f4053ba8c4bd37c4c6531ee77a1` |
+| `tokens.css` | `679a460cb97082510477666b3445b10763434b48844b1425ed98b303afb4a364` |
 | `fonts.css`  | `17e648824c8156b53e05ffc02ede3c32f82b8f6dcddd122ca5a4f51f05ea1633` |

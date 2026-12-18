@@ -31,13 +31,13 @@ describe("chapter 14", () => {
         ).toBe(true);
   });
 
-  it("labels the report as a teaching mock-up and depicts no Company product", () => {
+  it("labels the report as a teaching mock-up and depicts no company product", () => {
     const text = JSON.stringify([
       steps,
       SCENES.filter((s) => s.chapter === "c14"),
       CODEX.filter((c) => c.chapter === "c14"),
     ]);
-    expect(text).not.toMatch(/company|loam\b/i);
+    expect(text).not.toMatch(/\bloam\b/i);
     expect(MISSIONS.find((m) => m.id === "c14-m5")!.simplificationNotes.join(" ")).toMatch(
       /teaching mock-up/,
     );

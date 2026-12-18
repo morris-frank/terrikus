@@ -1144,17 +1144,17 @@ export const SOURCES = {
     link: 'Free and open: "Contains modified Copernicus Sentinel data [year]"',
     status: "Landscape satellite inset, labelled as a measurement",
   },
-  "img-company-authored": {
-    short: "Company-authored SVG and brand elements",
+  "img-own-authored": {
+    short: "Own SVG and illustrations",
     citation:
-      "Company-authored SVG and brand elements (`Soil sample (Company).svg`, 2025 biome vignettes, 2025 organism stipple drawings, 2026 Company-palette SVGs)",
-    link: "Company-owned",
+      "Own SVG and illustrations (2025 biome vignettes, 2025 organism stipple drawings, 2026 palette SVGs)",
+    link: "Owned",
     status: "Any profile",
   },
   "img-designer-infographics": {
     short: "Designer infographic set and hub harvest",
     citation: "Designer infographic set and hub harvest (2026-08-10 dump)",
-    link: "Designer work for Company; terms open (spec OD-6)",
+    link: "Commissioned designer work; terms open (spec OD-6)",
     status: "`internal` profile only, until the terms are confirmed",
   },
   "snd-freesound-cc0": {

@@ -7,14 +7,14 @@ import type { Asset } from "../content/schema";
 import { BADGE_SHAPES, CAST } from "./organisms/cast";
 
 const STIPPLE =
-  "Company 2025 organism stipple drawing (team vault, marketing assets, 2025 *.png), resized to 640 px WebP on 2026-10-06. Lime dot-stipple on transparent ground.";
+  "2025 organism stipple drawing, resized to 640 px WebP on 2026-10-06. Lime dot-stipple on transparent ground.";
 const BIOME =
-  "Company 2025 brand scene element (team vault, marketing assets, 2025 *.svg), copied unchanged on 2026-10-06.";
+  "2025 scene element, copied unchanged on 2026-10-06.";
 const SPRITE =
-  "Drawn in-house as SVG on 2026-10-06 to art-direction §6.2 (Obsidian monoline outline, one world-register fill, at most one detail line). Vector paths hand-written by a coding agent (Claude) under Company direction: no image model, no traced image. Morphology checked against referenceUrl at schematic level only; reference-drawn needs an illustrator's pass.";
+  "Drawn in-house as SVG on 2026-10-06 to art-direction §6.2 (Obsidian monoline outline, one world-register fill, at most one detail line). Vector paths hand-written by a coding agent (Claude) under direction: no image model, no traced image. Morphology checked against referenceUrl at schematic level only; reference-drawn needs an illustrator's pass.";
 
 const DESIGNER =
-  "Company designer illustration pack (team vault assets/company/, received 2026-10-11, owned outright), recoloured from the vault's design tokens onto the world register by tools/designer-assets.ts on 2026-10-11; shapes unchanged.";
+  "Designer illustration pack (received 2026-10-11, owned outright), recoloured from its design tokens onto the world register by tools/designer-assets.ts on 2026-10-11; shapes unchanged.";
 /** Cast sprites taken from the designer pack instead of hand-written paths. */
 const DESIGNER_ORGANISMS = new Set(["amoeba", "ciliate", "flagellate", "testate", "streptomyces", "mite", "springtail", "enchytraeid"]);
 const PROPS = ["farmhouse", "village", "tree-rounded", "tree-broadleaf", "conifer", "cow", "tractor"] as const;
@@ -26,68 +26,68 @@ export const ASSETS: Asset[] = [
   {
     id: "specimen-bacterium",
     path: "specimens/bacterium.webp",
-    source: "img-company-authored",
-    licence: "company",
-    owner: "Company",
+    source: "img-own-authored",
+    licence: "own",
+    owner: "Maurice Frank",
     truthStatus: "decorative",
     publicOk: true,
-    attribution: "Stipple drawing © Company",
+    attribution: "Stipple drawing © Maurice Frank",
     provenance: STIPPLE,
   },
   {
     id: "specimen-protozoan",
     path: "specimens/protozoan.webp",
-    source: "img-company-authored",
-    licence: "company",
-    owner: "Company",
+    source: "img-own-authored",
+    licence: "own",
+    owner: "Maurice Frank",
     truthStatus: "decorative",
     publicOk: true,
-    attribution: "Stipple drawing © Company",
+    attribution: "Stipple drawing © Maurice Frank",
     provenance: STIPPLE,
   },
   {
     id: "specimen-springtail",
     path: "specimens/springtail.webp",
-    source: "img-company-authored",
-    licence: "company",
-    owner: "Company",
+    source: "img-own-authored",
+    licence: "own",
+    owner: "Maurice Frank",
     truthStatus: "decorative",
     publicOk: true,
-    attribution: "Stipple drawing © Company",
+    attribution: "Stipple drawing © Maurice Frank",
     provenance: STIPPLE,
   },
   {
     id: "specimen-mite",
     path: "specimens/mite.webp",
-    source: "img-company-authored",
-    licence: "company",
-    owner: "Company",
+    source: "img-own-authored",
+    licence: "own",
+    owner: "Maurice Frank",
     truthStatus: "decorative",
     publicOk: true,
-    attribution: "Stipple drawing © Company",
+    attribution: "Stipple drawing © Maurice Frank",
     provenance: STIPPLE,
   },
   {
     id: "specimen-earthworm",
     path: "specimens/earthworm.webp",
-    source: "img-company-authored",
-    licence: "company",
-    owner: "Company",
+    source: "img-own-authored",
+    licence: "own",
+    owner: "Maurice Frank",
     truthStatus: "decorative",
     publicOk: true,
-    attribution: "Stipple drawing © Company",
+    attribution: "Stipple drawing © Maurice Frank",
     provenance: STIPPLE,
   },
   ...(["agri", "croprot", "forest", "plant", "rhizosphere", "wetland"] as const).map(
     (b): Asset => ({
       id: `biome-${b}`,
       path: `biomes/${b}.svg`,
-      source: "img-company-authored",
-      licence: "company",
-      owner: "Company",
+      source: "img-own-authored",
+      licence: "own",
+      owner: "Maurice Frank",
       truthStatus: "decorative",
       publicOk: true,
-      attribution: "Scene element © Company",
+      attribution: "Scene element © Maurice Frank",
       provenance: BIOME,
     }),
   ),
@@ -95,12 +95,12 @@ export const ASSETS: Asset[] = [
     (o): Asset => ({
       id: `organism-${o.id}`,
       path: `organisms/${o.id}.svg`,
-      source: "img-company-authored",
-      licence: "company",
-      owner: "Company",
+      source: "img-own-authored",
+      licence: "own",
+      owner: "Maurice Frank",
       truthStatus: o.truth,
       publicOk: true,
-      attribution: "Drawing © Company",
+      attribution: "Drawing © Maurice Frank",
       referenceUrl: o.referenceUrl,
       provenance: DESIGNER_ORGANISMS.has(o.id) ? DESIGNER : SPRITE,
     }),
@@ -109,12 +109,12 @@ export const ASSETS: Asset[] = [
     (b): Asset => ({
       id: `badge-${b}`,
       path: `organisms/badges/${b}.svg`,
-      source: "img-company-authored",
-      licence: "company",
-      owner: "Company",
+      source: "img-own-authored",
+      licence: "own",
+      owner: "Maurice Frank",
       truthStatus: "schematic",
       publicOk: true,
-      attribution: "Group badge © Company",
+      attribution: "Group badge © Maurice Frank",
       provenance: SPRITE,
     }),
   ),
@@ -122,24 +122,24 @@ export const ASSETS: Asset[] = [
     (p): Asset => ({
       id: `prop-${p}`,
       path: `props/${p}.svg`,
-      source: "img-company-authored",
-      licence: "company",
-      owner: "Company",
+      source: "img-own-authored",
+      licence: "own",
+      owner: "Maurice Frank",
       truthStatus: "decorative",
       publicOk: true,
-      attribution: "Illustration © Company",
+      attribution: "Illustration © Maurice Frank",
       provenance: DESIGNER,
     }),
   ),
   {
     id: "organism-atlas",
     path: "organisms/atlas.svg",
-    source: "img-company-authored",
-    licence: "company",
-    owner: "Company",
+    source: "img-own-authored",
+    licence: "own",
+    owner: "Maurice Frank",
     truthStatus: "schematic",
     publicOk: true,
-    attribution: "Drawings © Company",
+    attribution: "Drawings © Maurice Frank",
     provenance: "Generated by tools/atlas.ts from the organism sprites and group badges in organisms/.",
   },
   {
@@ -230,25 +230,13 @@ export const ASSETS: Asset[] = [
   {
     id: "brand-icon",
     path: "brand/icon.svg",
-    source: "img-company-authored",
-    licence: "company",
-    owner: "Company",
+    source: "img-own-authored",
+    licence: "own",
+    owner: "Maurice Frank",
     truthStatus: "decorative",
     publicOk: true,
-    attribution: "Terrikus mark © Company",
+    attribution: "Terrikus mark © Maurice Frank",
     provenance: "Copied unchanged from icons/icon.svg (the README icon) on 2026-10-09.",
-  },
-  {
-    id: "brand-wordmark",
-    path: "brand/wordmark.svg",
-    source: "img-company-authored",
-    licence: "company",
-    owner: "Company",
-    truthStatus: "decorative",
-    publicOk: true,
-    attribution: "Company wordmark © Company",
-    provenance:
-      "Company wordmark SVG in Obsidian ink, copied unchanged from the Company hub (org overview title artwork) on 2026-10-09.",
   },
 ];
 

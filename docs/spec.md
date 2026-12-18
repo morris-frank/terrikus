@@ -17,8 +17,8 @@ Terrikus becomes a **playable soil science textbook**: one generic valley, six n
 
 What changes for people:
 
-- **Company team and new hires:** a shared, sourced picture of soil science and of the evidence ladder (measurement → derived → interpretation → recommendation) the company works by.
-- **Customers and partners (seed/breeding and agri-input scientists):** a credible, beautiful explainer for why sampling protocol, benchmarks and confidence matter. It shows no Company product, capability or result.
+- **Teams and new hires in soil work:** a shared, sourced picture of soil science and of the evidence ladder (measurement → derived → interpretation → recommendation).
+- **Customers and partners (seed/breeding and agri-input scientists):** a credible, beautiful explainer for why sampling protocol, benchmarks and confidence matter. It shows no real product, capability or result.
 - **Public (later, after review):** an approachable textbook with no points, scores or leaderboards.
 
 It is **not** a product demo, a soil-health score, a grower tool or a marketing claim.
@@ -212,7 +212,7 @@ Quality governor: rolling frame time > 20 ms for 2 s drops a tier (shaders → p
   - `internal` (default): all content; anything not `approved` shows a "Scientific review pending" badge; internal-only assets allowed.
   - `public`: build fails on any content node not `approved` or any asset with `publicOk: false`.
 - **Bundle scan.** After build, fail if any BioRender or strangespecimens file is present.
-- No Company capability, product or result is depicted as real (world-bible §9).
+- No real company capability, product or result is depicted as real (world-bible §9).
 
 ## 10. Decision log
 
@@ -244,7 +244,7 @@ An agent must not settle a pending decision; it raises it and builds around it.
 | OD-2 | Water pigment: functional blue vs bespoke | pending | CTO | None |
 | OD-3 | `duration-zoom` 1100 ms token | pending | CTO | Local constant until decided |
 | OD-4 | Deployment target: IAP-gated internal hub artifacts path (recommended) vs other; hub card; service account | taken by the loop 2026-10-08: IAP-gated hub artifacts path, founder to review | Founder + orchestrator | None; static relative build |
-| OD-5 | Public profile and host (e.g. a share domain) | taken by the founder 2026-10-09: the internal build, review badges and all, goes public on Vercel, first at pedologicus.com, at terrikus.com since the 2026-10-10 rename (Company team, Git integration; moved from a Cloudflare Worker on 2026-10-10); host and going public are the founder's decisions of 2026-10-09 and 2026-10-10, recorded here, not new ones; the `public` profile waits on OD-7 | Founder | None |
+| OD-5 | Public profile and host (e.g. a share domain) | taken by the founder 2026-10-09: the internal build, review badges and all, goes public on Vercel, first at pedologicus.com, at terrikus.com since the 2026-10-10 rename (Git integration; moved from a Cloudflare Worker on 2026-10-10); host and going public are the founder's decisions of 2026-10-09 and 2026-10-10, recorded here, not new ones; the `public` profile waits on OD-7 | Founder | None |
 | OD-6 | Designer infographic contract terms; AI imagery policy | pending | Founder | None; excluded from bundle |
 | OD-7 | Scientific reviewer per chapter | pending | Founder / CSO | Content ships `draft` with badge |
 | OD-8 | Living backdrop vs design system "entry animation only" rule | pending | CTO | Ambient behind toggle; reduced motion respected |
@@ -255,7 +255,7 @@ An agent must not settle a pending decision; it raises it and builds around it.
 | OD-13 | Pilot thresholds and instrument | pending | Founder | Not in Build phase |
 | OD-14 | Dark underground scenes vs light-only UI | pending | CTO | Build uses hero-dark as illustration only |
 | OD-15 | Platform vs hub token source (D-6) | decided (platform), flagged for review | CTO | Vendored from platform |
-| OD-16 | Chapter 14 honest-report mock-up: how close it may sit to Company's own report vocabulary and layout (benchmark, confidence, provenance blocks), and whether Company is named anywhere in the chapter | pending | Founder | Generic "farm lab"; report labelled a teaching mock-up, not any company's product; Company not named |
+| OD-16 | Chapter 14 honest-report mock-up: how close it may sit to a real lab report's vocabulary and layout (benchmark, confidence, provenance blocks) | pending | Founder | Generic "farm lab"; report labelled a teaching mock-up, not any company's product |
 
 ## 12. Steps
 

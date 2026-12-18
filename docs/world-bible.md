@@ -964,7 +964,7 @@ Accepted variants are listed per chain in the content file. Diagnostics:
 
 ### Chapter 14 — What Does the Sample Tell Us? (capstone)
 
-This is the Company chapter. It turns the whole world into a lesson about **what can be claimed, and how confidently**. Company does not appear as an oracle. A generic "lab" stands for any measurement-and-inference workflow.
+This is the evidence chapter. It turns the whole world into a lesson about **what can be claimed, and how confidently**. No company appears as an oracle. A generic "lab" stands for any measurement-and-inference workflow.
 
 **Learning objectives**
 
@@ -988,7 +988,7 @@ This is the Company chapter. It turns the whole world into a lesson about **what
   - primers miss a clade;
   - 16S copy number varies from about 1 to 15+ (`louca-2018`).
 - `c14-jar`: **the squeezing jar**, a fixed-size jar of reads that always fills to the brim. A spike-in estimates absolute counts (with its own extraction and amplification bias) (`gloor-2017`, `smets-2016`, `morton-2019`).
-- `c14-report`: the player assembles a **small honest report**. Each block is typed (measured / derived / interpreted / would-do) and must carry a benchmark, a confidence and a provenance before it can be placed. It is clearly labelled as a teaching mock-up, not a Company product.
+- `c14-report`: the player assembles a **small honest report**. Each block is typed (measured / derived / interpreted / would-do) and must carry a benchmark, a confidence and a provenance before it can be placed. It is clearly labelled as a teaching mock-up, not a real product.
 
 **Missions**
 
@@ -1017,7 +1017,7 @@ This is the Company chapter. It turns the whole world into a lesson about **what
 
 ### Chapter ★ — The Neighbour's Chemical Toolkit (optional)
 
-**Status:** optional, and opened by a rumor. It uses only **published textbook examples** (the *Bacillus* lipopeptide families, *Streptomyces*, teixobactin). It does **not** mention, imply or depict Company bioassets, LOAM or any V3 discovery work, because the data boundary there is unresolved. It contains no real sequences other than public textbook examples.
+**Status:** optional, and opened by a rumor. It uses only **published textbook examples** (the *Bacillus* lipopeptide families, *Streptomyces*, teixobactin). It does **not** mention, imply or depict any real company's bioassets or discovery work. It contains no real sequences other than public textbook examples.
 
 **Learning objectives**
 
@@ -1118,7 +1118,7 @@ aggregate · anaerobic microsite · arbuscule · bulk density · catena · CEC �
 1. **Every fact carries `sources` ids and a `confidence`** (firm / estimate / contested). Numbers are ranges or orders of magnitude unless the source is firm.
 2. **Evidence types stay separate on screen:** measured / derived / inferred / interpreted / recommendation. Indicators describe; models predict.
 3. **Microbiome causality:** no community shift *causes* an outcome without a mechanism and an evidence step. Sequencing connectors are limited to *is associated with*.
-4. **No Company capability, product, maturity, indicator, score or result** appears as real. The capstone report is a labelled teaching mock-up.
+4. **No real company capability, product, maturity, indicator, score or result** appears as real. The capstone report is a labelled teaching mock-up.
 5. **No customer names, variety names, fields, trials, sample IDs or account framing.** A hashed denylist test enforces this (spec §9).
 6. **No universal soil-health score, leaderboard, currency or streak.**
 7. **Organisms are not good or bad.** Copy uses "can / often / in this context".

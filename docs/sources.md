@@ -232,7 +232,7 @@ These are sources of **images**, not facts. Each shipped file also gets a row in
 | id | Source | Licence / terms (as found 2026-10-06) | Alter? | Allowed use |
 |---|---|---|---|---|
 | `img-sentinel-2` | Copernicus Sentinel-2 | Free and open: "Contains modified Copernicus Sentinel data [year]" | yes | Landscape satellite inset, labelled as a measurement |
-| `img-company-authored` | Company-authored SVG and brand elements (`Soil sample (Company).svg`, 2025 biome vignettes, 2025 organism stipple drawings, 2026 Company-palette SVGs) | Company-owned | yes | Any profile |
-| `img-designer-infographics` | Designer infographic set and hub harvest (2026-08-10 dump) | Designer work for Company; terms open (spec OD-6) | internal only | `internal` profile only, until the terms are confirmed |
+| `img-own-authored` | Own SVG and illustrations (2025 biome vignettes, 2025 organism stipple drawings, 2026 palette SVGs) | Owned | yes | Any profile |
+| `img-designer-infographics` | Designer infographic set and hub harvest (2026-08-10 dump) | Commissioned designer work; terms open (spec OD-6) | internal only | `internal` profile only, until the terms are confirmed |
 | `snd-freesound-cc0` | Freesound (freesound.org) field recordings marked CC0 1.0 | CC0 1.0 public domain dedication, checked per sound on its page 2026-10-10 | yes | Background ambience beds under the music, each listed in the manifest with its Freesound id |
 | `font-inter`, `font-plex-mono` | Inter; IBM Plex Mono | SIL OFL 1.1 | — | UI type, licence file in repo |

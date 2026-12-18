@@ -4,7 +4,7 @@ import { bundledAssets } from "../assets/manifest";
 import { t, tl } from "../i18n";
 
 const LICENCE: Record<Licence, string> = {
-  company: "Company",
+  own: "Maurice Frank",
   pd: tl("Public domain"),
   cc0: "CC0",
   "cc-by": "CC BY",

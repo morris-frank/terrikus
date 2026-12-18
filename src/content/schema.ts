@@ -116,7 +116,7 @@ export interface Scene extends Reviewed {
   chapter: ChapterId | "valley";
   title: string;
   scale: Scale;
-  /** Plate brightness under the HUD: wordmark, titles and HUD glass take the opposite ink. */
+  /** Plate brightness under the HUD: titles and HUD glass take the opposite ink. */
   tone: "light" | "dark";
   /** Painter recipe id (src/world/painter/recipes). */
   recipe: string;
@@ -600,8 +600,7 @@ export interface World {
   sources: SourceId[];
 }
 
-export type Licence =
-  "company" | "pd" | "cc0" | "cc-by" | "cc-by-sa" | "ofl" | "copernicus" | "internal-only";
+export type Licence = "own" | "pd" | "cc0" | "cc-by" | "cc-by-sa" | "ofl" | "copernicus" | "internal-only";
 
 export interface Asset {
   id: string;

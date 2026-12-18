@@ -20,7 +20,7 @@ This is the content backbone for Terrikus. It says **what is true, how sure we a
   - **[firm]**: textbook consensus or a well-replicated measurement.
   - **[estimate]**: a published synthesis or model estimate; the order of magnitude is reliable, the exact figure is not.
   - **[contested]**: active scientific disagreement; the world must present it as open.
-- **Evidence-type tags.** These mirror the Company rule that measurement, derived evidence, interpretation and recommendation are kept apart:
+- **Evidence-type tags.** These keep apart measurement, derived evidence, interpretation and recommendation:
   - *measured*: an instrument or count produced it.
   - *derived*: calculated from measurements (e.g. pore diameter from a matric potential).
   - *inferred*: a model, a proxy or a statistical association.
@@ -28,15 +28,15 @@ This is the content backbone for Terrikus. It says **what is true, how sure we a
   - **T1 Surface:** no prior knowledge; one idea, seen directly.
   - **T2 Explorer:** connects two or three ideas into a mechanism.
   - **T3 Naturalist:** quantitative reasoning, trade-offs, context-dependence.
-  - **T4 Analyst:** what evidence can and cannot support. This is the "Company lens": measurement versus inference versus interpretation.
+  - **T4 Analyst:** what evidence can and cannot support. This is the analyst lens: measurement versus inference versus interpretation.
 
 ### Binding content rules (from company guidance)
 
 1. Indicators *describe*, models *predict*. The world never shows a universal "soil health score".
 2. Microbiome data are noisy and compositional. Never let a community shift "cause" an outcome in the world without an explicit mechanism and evidence step.
-3. Never invent Company capabilities, maturity or results. Company does not appear in the content as an oracle; it may appear as one example of a measurement-and-inference workflow, in generic terms.
+3. Never invent company capabilities, maturity or results. No company appears in the content as an oracle; a generic lab may stand for a measurement-and-inference workflow.
 4. Crop worlds are generic: spinach, pea, bush bean, sugar beet and rice may appear as *crops*. They are never tied to a customer, a field or a confidential dataset.
-5. Molecules such as iturin, fengycin and surfactin are textbook examples of microbial chemistry, not Company discoveries or leads.
+5. Molecules such as iturin, fengycin and surfactin are textbook examples of microbial chemistry, not anyone's discoveries or leads.
 
 ### Recorded decisions (made autonomously; review later)
 
@@ -46,7 +46,7 @@ This is the content backbone for Terrikus. It says **what is true, how sure we a
 | D2 | The scale ladder (landscape → cell/molecule) is the primary navigation axis; chapters are "lenses" over it | Matches the explorable-world brief; one world, many lenses |
 | D3 | "Humus" is taught as a historical concept, replaced by the POM/MAOM continuum | Current consensus moved away from humic substances ([Lehmann & Kleber 2015](https://doi.org/10.1038/nature16069); [Lavallee et al. 2020](https://doi.org/10.1111/gcb.14859)) |
 | D4 | Common mycorrhizal networks ("wood wide web") appear only with an explicit contested flag | [Karst et al. 2023](https://doi.org/10.1038/s41559-023-01986-1) |
-| D5 | Chapter 19 (measurement vs inference) is a first-class chapter, not an appendix | It is the Company-specific lesson and the hardest to teach |
+| D5 | Chapter 19 (measurement vs inference) is a first-class chapter, not an appendix | It is the core lesson and the hardest to teach |
 | D6 | Generic crop worlds: spinach (home), pea/bean (legume + rotation), sugar beet (C:N + a published suppressive-soil story), rice (redox) | Inherited from the prototype relevance map, customer links removed |
 
 ### Primary orientation sources
@@ -444,7 +444,7 @@ Ants, termites, beetle larvae, millipedes, woodlice and moles. Termites and ants
 
 ### Visually explorable (chapter-wide)
 
-This is the richest gallery. Use the **Company illustration set** and the company-illustration skill for organisms. Every organism card shows: size bar, what it eats, what eats it, what it transforms, conditions it needs, and a "how we know" line (microscopy, culturing, DNA). The food web can be a living mobile that reorganises when a channel is starved.
+This is the richest gallery. Use the **stipple illustration set** for organisms. Every organism card shows: size bar, what it eats, what eats it, what it transforms, conditions it needs, and a "how we know" line (microscopy, culturing, DNA). The food web can be a living mobile that reorganises when a channel is starved.
 
 ### Interactions (chapter-wide)
 
@@ -847,7 +847,7 @@ This is the richest gallery. Use the **Company illustration set** and the compan
 4. **Rotation** breaks pest and pathogen cycles, diversifies root inputs and spreads risk. Short rotations of the same crop or family can cause **yield decline** through host-specific pathogens and negative plant–soil feedback — [Bennett et al. 2012](https://doi.org/10.1111/j.1469-185X.2011.00184.x); [van der Putten et al. 2013](https://doi.org/10.1111/1365-2745.12054).
 5. **Residue management**: returning residues feeds SOM and soil life but can immobilise N (high C:N) and carry over pathogens. Removing them for bioenergy or bedding exports carbon and nutrients.
 6. **Inputs**: fertiliser, lime, manure, compost and biologicals. Each acts through the mechanisms in Chapters 5–15, and none acts universally.
-7. **Management is G×E×M**: outcomes depend on genotype × environment × management together. A practice that works in one soil and climate may not in another. This is why benchmarks and trials matter more than rules of thumb (the Company modelling stance; see Chapter 19).
+7. **Management is G×E×M**: outcomes depend on genotype × environment × management together. A practice that works in one soil and climate may not in another. This is why benchmarks and trials matter more than rules of thumb (see Chapter 19).
 
 ### Numbers
 
@@ -929,7 +929,7 @@ This is the richest gallery. Use the **Company illustration set** and the compan
 
 ## Chapter 19 — Measurement, derived evidence, inference, interpretation, recommendation
 
-This is the Company chapter. It turns the whole world into a lesson about **what we can claim and how confidently**.
+This is the evidence chapter. It turns the whole world into a lesson about **what we can claim and how confidently**.
 
 ### Core ideas
 

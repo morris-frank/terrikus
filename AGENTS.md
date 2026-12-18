@@ -33,7 +33,7 @@ order of work is `docs/backlog.md`.
    values. Every bench shows the "Teaching model — direction, not prediction"
    banner. The ledger is integer double-entry and conserves every element
    exactly; noise lives only in the measurement layer.
-6. **No Company capability, product, maturity, score or result appears as
+6. **No real company capability, product, maturity, score or result appears as
    real.** No points, scores, currency, streaks or leaderboards; the notebook is
    the only reward. Organisms are never "good" or "bad".
 7. **Two colour registers.** UI colours come from the vendored design system
@@ -51,7 +51,7 @@ order of work is `docs/backlog.md`.
 
 ## No fingernail borders
 
-**No fingernail borders. Never.** A border on one side only is allowed solely as a 1px neutral hairline divider (between rows, under a header, between panes). No accent strip, no left or top bar, no coloured or thicker single edge, no one-sided border on anything rounded, no edge that marks hover, selection or the active item. Mark state and emphasis with a fill, a full ring or the text itself. The shared Company ui-slop check enforces it in CI (`.github/workflows/ui-slop.yml`); run it locally with `node <Company/.github>/ui-slop/check.mjs`.
+**No fingernail borders. Never.** A border on one side only is allowed solely as a 1px neutral hairline divider (between rows, under a header, between panes). No accent strip, no left or top bar, no coloured or thicker single edge, no one-sided border on anything rounded, no edge that marks hover, selection or the active item. Mark state and emphasis with a fill, a full ring or the text itself.
 
 ## Layout
 

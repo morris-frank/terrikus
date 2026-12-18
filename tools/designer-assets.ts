@@ -1,10 +1,10 @@
 /**
- * Brings Company designer illustrations into the game. The team vault keeps
- * them on its 16 design tokens (assets/company/, restyled by the vault's
+ * Brings the designer illustrations into the game. The source folder keeps
+ * them on its 16 design tokens (restyled by an external
  * .bin/restyle-assets.py); here each token is mapped onto the world register,
  * so Lime never reaches a plate and organisms keep their Obsidian outline.
  *
- *   mise exec -- pnpm exec tsx tools/designer-assets.ts <vault>/assets/company
+ *   mise exec -- pnpm exec tsx tools/designer-assets.ts <designer-assets-dir>
  *
  * writes src/assets/props/*.svg and the swapped src/assets/organisms/*.svg, then
  * regenerates src/world/painter/props.gen.ts (the props as strings the isomorphic

@@ -14,7 +14,7 @@ Three commitments follow from that thesis and from company rules:
 
 1. **Knowledge is the only key.** Progress is gated by what the player can explain, never by grinding, timers, currency or upgrades (Outer Wilds model).
 2. **The simulation tells the truth within stated bounds.** It is small, rule-based and mass-conserving for C, N and water. It never invents a field outcome, and it labels itself a teaching model.
-3. **Evidence types stay separate on screen.** What you *saw* (measurement), what you *derived* (evidence), what you *think* (interpretation) and what you would *do* (recommendation) are four visually distinct things in the notebook. This is Company' own hierarchy, taught as a game mechanic.
+3. **Evidence types stay separate on screen.** What you *saw* (measurement), what you *derived* (evidence), what you *think* (interpretation) and what you would *do* (recommendation) are four visually distinct things in the notebook. This is the evidence hierarchy, taught as a game mechanic.
 
 ---
 
@@ -102,7 +102,7 @@ Design principles from Wieman, Adams & Perkins (2008, *Science*), Adams et al. (
 - **What:** citizen science puzzles where players' solutions were scored by physics (Foldit) or synthesised and tested in a real lab (Eterna).
 - **Why it works:** real stakes; Eterna's split between in-silico score and *wet-lab result* taught players that models and experiments disagree.
 - **We take:** the **model vs. measurement split** as a late-game theme: in the molecular chapter, a candidate peptide's in-silico prediction is a different card type from an assay result, and both differ from a field result. This mirrors the relevance map's chain (observed outcome → hypothesis → candidate → assay → plant test → field evidence).
-- **We refuse:** implying players contribute to real Company R&D. That would fabricate capability. Any citizen-science framing is out of scope.
+- **We refuse:** implying players contribute to real R&D. That would fabricate capability. Any citizen-science framing is out of scope.
 
 ---
 
@@ -341,7 +341,7 @@ The aim is to learn whether the game teaches causal reasoning, not whether peopl
 
 ### 12.1 Design
 
-- **Participants:** 8–12 Company employees without agronomy/microbiology background (engineering, commercial, ops), recruited voluntarily. Small sample: a usability and learning signal, not statistical proof.
+- **Participants:** 8–12 adults without agronomy/microbiology background (engineering, commercial, ops), recruited voluntarily. Small sample: a usability and learning signal, not statistical proof.
 - **Scope:** chapters 0, 1, 2, 4 and the short capstone (~60 min over 2–4 sessions).
 - **Instruments:**
   1. **Pre-test** (in-app, before chapter 0, ~6 min): 8 causal items, two per target mechanism (habitat/O2, decomposition and C fate, immobilization, measurement vs. inference). Each item: a scenario, a forced choice, and a one-line "why". Plus 2 confidence ratings.

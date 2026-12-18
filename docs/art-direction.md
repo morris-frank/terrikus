@@ -9,7 +9,7 @@ date: 2026-10-06
 
 > **Painted places, honest diagrams.** Backdrops are lively, textured and beautiful. Anything that teaches stays crisp, labelled, scaled and sourced. Ambient motion is atmosphere; event motion is meaning.
 
-Inputs: `docs/research/visual-direction.md` (D1–D8, shaders S1–S9), the Company design system (platform `packages/design-system` v0.2.0), and stillwet.art as the reference for *quality of liveliness*. Nothing from stillwet.art is copied.
+Inputs: `docs/research/visual-direction.md` (D1–D8, shaders S1–S9), the vendored design system (`src/design-system/`), and stillwet.art as the reference for *quality of liveliness*. Nothing from stillwet.art is copied.
 
 Contents:
 
@@ -40,7 +40,7 @@ Contents:
 
 | Register | Where | Source of truth | Rules |
 |---|---|---|---|
-| **UI register** | Notebook, bench controls, cards, HUD, dialogs, charts | Vendored design-system tokens (`src/design-system/`, spec D-6) | Standard Company rules unchanged: Inter, Plex Mono for numbers, Obsidian ink, page #F5F6F6, Lime single accent, green text #384C10 |
+| **UI register** | Notebook, bench controls, cards, HUD, dialogs, charts | Vendored design-system tokens (`src/design-system/`, spec D-6) | Standard design-system rules unchanged: Inter, Plex Mono for numbers, Obsidian ink, page #F5F6F6, Lime single accent, green text #384C10 |
 | **World register** | Canvas plates, scene SVG, organism sprites | `src/styles/scene.css` (local, illustration-only) | Earth and water pigments bound to design-system primitives where one exists; new hexes are listed and need sign-off; never used for UI text or UI fills |
 
 The world register is a local scene palette, documented and bounded, instead of extending the design system for one product.
@@ -182,7 +182,7 @@ While a prediction, chain builder or codex page is open, layers 0–3 dim to 60 
 
 - Built by a seeded brush painter: stroke fields along flow directions, stipple for grain texture, paper grain overlay at 4–6 %.
 - Earth palette only (§3.2). No photographic textures in plates.
-- The style references the Company 2025 stipple illustrations (`img-company-authored`): stipple density communicates organic matter and depth.
+- The style references the 2025 stipple illustrations (`img-own-authored`): stipple density communicates organic matter and depth.
 
 ### 6.2 Organisms and objects
 
@@ -222,7 +222,7 @@ type Asset = {
   id: string;
   path: string;            // inside src/assets/
   source: SourceId;        // an img-* or font-* id in sources.md
-  licence: 'company' | 'pd' | 'cc0' | 'cc-by' | 'cc-by-sa' | 'ofl' | 'internal-only';
+  licence: 'own' | 'pd' | 'cc0' | 'cc-by' | 'cc-by-sa' | 'ofl' | 'internal-only';
   owner: string;
   truthStatus: 'reference-drawn' | 'schematic' | 'decorative' | 'measured';
   publicOk: boolean;
@@ -233,7 +233,7 @@ type Asset = {
 
 | Source (id in sources.md) | Use | Bundled? | publicOk |
 |---|---|---|---|
-| `img-company-authored` (2025 brand, stipple, icons) | Plate style, icons | yes | yes |
+| `img-own-authored` (2025 stipple, icons) | Plate style, icons | yes | yes |
 | `img-designer-infographics` | Internal reference plates | internal profile only | **no** (contract terms open, OD-6) |
 | `img-sentinel-2` | Satellite inset (ch. 13) | yes (Copernicus licence, attribution) | yes |
 | `font-inter`, `font-plex-mono` | Fonts via @fontsource | yes (OFL) | yes |
